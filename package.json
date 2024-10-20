@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbo",
-    "build": "next build",
-    "start": "next start"
+    "dev": "node init && next dev --turbo",
+    "build": "node init && next build",
+    "start": "node init && next start"
   },
   "dependencies": {
     "@ramonak/react-progress-bar": "^5.3.0",
@@ -64,7 +64,7 @@
     "typescript": "^5.6.2",
     "typescript-eslint": "^8.9.0"
   },
-  "description": "��#\u0000 \u0000E\u0000d\u0000u\u0000C\u0000o\u0000d\u0000e\u0000r\u0000\r\u0000 \u0000",
+  "description": "\ufffd\ufffd#\u0000 \u0000E\u0000d\u0000u\u0000C\u0000o\u0000d\u0000e\u0000r\u0000\r\u0000 \u0000",
   "main": "index.js",
   "keywords": [],
   "author": "",
